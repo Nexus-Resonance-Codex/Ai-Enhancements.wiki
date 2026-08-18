@@ -1,4 +1,4 @@
-# Nexus Resonance Codex: AI Enhancements (nrc-ai) Wiki
+# Nexus Resonance Codex: AI Enhancements Wiki
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Nexus-Resonance-Codex/.github/main/profile/nrc_logo.png" width="380" alt="NRC AI Enhancements Logo">
