@@ -1,5 +1,7 @@
 # GitHub Models & Prompts Interactive Suite
 
+> **⚠️ RETIRED — GitHub Models was shut down on 2026-07-30.** The `.prompt.yml` files documented below no longer surface anywhere on GitHub and have been removed from the repository. Use the successor suite instead: **[[Copilot-Prompts-Suite|Copilot Prompts Suite]]** — 14 `.github/prompts/*.prompt.md` files runnable in Copilot Chat on github.com and in VS Code. This page is kept for historical reference only.
+
 The `Ai-Enhancements` repository includes a complete interactive `.prompt.yml` suite located in `.github/prompts/`.
 
 ## Available Interactive Prompts

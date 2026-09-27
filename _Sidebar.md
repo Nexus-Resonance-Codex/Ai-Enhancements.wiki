@@ -2,7 +2,8 @@
 - [[Home|Wiki Home]]
 - [[Architecture-Overview|Architecture Overview]]
 - [[Architecture-Deep-Dive|Architecture Deep Dive]]
-- [[GitHub-Models-Prompts-Suite|GitHub Prompts Suite]]
+- [[GitHub-Models-Prompts-Suite|GitHub Prompts Suite]] *(retired 2026-07-30)*
+- [[Copilot-Prompts-Suite|Copilot Prompts Suite]]
 
 ---
 
