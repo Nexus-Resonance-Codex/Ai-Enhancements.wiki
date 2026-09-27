@@ -1,8 +1,26 @@
 ### NRC AI Enhancements
 - [[Home|Wiki Home]]
 - [[Architecture-Overview|Architecture Overview]]
-- [[Cognitive-Integrity-Sweep|Cognitive Integrity Sweep]]
+- [[Architecture-Deep-Dive|Architecture Deep Dive]]
 - [[GitHub-Models-Prompts-Suite|GitHub Prompts Suite]]
+
+---
+
+### Getting Started
+- [[Installation-Guide|Installation Guide]]
+- [[Quickstart-Tutorial|Quickstart Tutorial]]
+- [[Configuration|Configuration]]
+- [[Testing-Guide|Testing Guide]]
+
+---
+
+### Tutorials & Cookbook
+- [[Tutorial-Demo-Walkthrough|Demo Walkthrough]]
+- [[Tutorial-HuggingFace-Integration|HuggingFace Integration]]
+- [[Tutorial-OpenFold-Integration|OpenFold Integration]]
+- [[Tutorial-Ollama|Ollama Guide]]
+- [[Tutorial-NRC-Playground|NRC Playground]]
+- [[Recipes|Recipes]]
 
 ---
 
@@ -12,6 +30,7 @@
 - [[Golden-Spiral-RoPE|Golden Spiral RoPE]]
 - [[Phi-Void-Positional-Encoding|Phi-Void Positional Encoding]]
 - [[QRT-Geometric-Attention-Bias|QRT Geometric Bias]]
+- [[QRT-Convolution|QRT Convolution]]
 
 ---
 
@@ -51,3 +70,13 @@
 - [[TUPT-Sync-Seed|TUPT Sync Seed]]
 - [[Geometric-Lattice-Isomorphism|Geometric Lattice Isomorphism]]
 - [[NRC-Protein-Folding-Engine|NRC Protein Folding Engine]]
+
+---
+
+### Reference & Support
+- [[API-Index|API Index]]
+- [[Glossary|Glossary]]
+- [[FAQ|FAQ]]
+- [[Troubleshooting|Troubleshooting]]
+- [[Contributing-Guide|Contributing Guide]]
+- [[Changelog|Changelog]]

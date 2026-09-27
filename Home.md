@@ -31,7 +31,7 @@ Unlike classical deep learning frameworks that rely on stochastic heuristics (su
 
 ### 1. Foundational Theory
 - [[Architecture-Overview|Architecture Overview]] — The mathematical axioms of NRC ($\phi^\infty$, TTT-7, and MST).
-- [[Cognitive-Integrity-Sweep|Cognitive Integrity Sweep (CIS)]] — The three-step verification gate.
+- [[Architecture-Deep-Dive|Architecture Deep Dive]] — System dataflow, module composition, and the vendored math core.
 
 ### 2. Attention & Positional Operators
 - [[Hodge-Phi-Torsion-Attention|Hodge-Phi Torsion Attention]]
